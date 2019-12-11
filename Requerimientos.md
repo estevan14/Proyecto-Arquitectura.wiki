@@ -30,7 +30,8 @@
 | Salidas| Visualización del tiempo de liberación de espacios disponibles. | 
 | Prioridad| Media |  
 
-**4. Reservación del espacio de un parqueadero **
+
+**4. Reservación del espacio de un parqueadero**
 
 | Id. Requerimiento | FR-004 | 
 | --- | --- | 
