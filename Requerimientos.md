@@ -30,7 +30,7 @@
 | Salidas| Visualización del tiempo de liberación de espacios disponibles. | 
 | Prioridad| Media |  
 
-**4. Reservación del espacio de un parqueadero ** 
+**4. Reservación del espacio de un parqueadero **
 
 | Id. Requerimiento | FR-004 | 
 | --- | --- | 
@@ -40,7 +40,7 @@
 | Salidas| Visualización de reserva | 
 | Prioridad| Alta |  
 
-**5. Consulta del saldo de tarjeta socio ** 
+**5. Consulta del saldo de tarjeta socio**
 
 | Id. Requerimiento | FR-005 | 
 | --- | --- | 
