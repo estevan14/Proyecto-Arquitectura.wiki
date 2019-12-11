@@ -67,35 +67,31 @@
 
 | Id. Requerimiento | FR-002 | 
 | --- | --- | 
-| Descripción |Los espacios del cambiaran de estado por acción del conductor (cliente) cuando este reservado o esté disponible y se actualizara en el portal web, además el administrador del parqueadero podrá cambiar la disponibilidad del parqueadero por diferentes motivos.| 
-| Entradas | Muestra las diferencias de archivo que no han sido preparadas | 
-| Procesos| Muestra las diferencias de archivo que no han sido preparadas | 
-| Salidas| Muestra las diferencias de archivo que no han sido prepara | 
-| Prioridad| Muestra las diferencias de archivo que no han sido preparadas | 
-| Dependencias| Muestra las diferencias de archivo que no han sido preparadas | 
+| Descripción | El portal web mostrara en qué estado se encuentren los espacios de los parqueaderos.| 
+| Entradas | Estados de los espacios | 
+| Procesos| El portal web se encargará de actualizar una vez que un espacio este alquilado, también realizará el mismo proceso al momento de que esté disponible.  Además, el administrador del parqueadero pondrá la disponibilidad de los espacios manualmente cuando estos estén deshabilitados por diferentes motivos. | 
+| Salidas| Visualización del estado de los espacios | 
+| Prioridad| Alta | 
 
+**3. Consulta de información sobre el uso de los espacios** 
 
-**3. Consulta de información del uso de los espacios**
+| Id. Requerimiento | FR-003 | 
+| --- | --- | 
+| Descripción | El portal web permitirá obtener información sobre la demanda que han tenido los espacios del parqueadero. | 
+| Entradas | Solicitud de consulta de la demanda de los espacios| 
+| Procesos| El administrador del parqueadero accede a la opción ¿Información de uso?, en donde se mostrará información relevante sobre el alquiler de los espacios | 
+| Salidas| Visualización del uso de los espacios| 
+| Prioridad| Media | 
 
-| Id. Requerimiento | FR-003 |
-| --- | --- |
-| Descripción | Enumera todos los archivos nuevos o modificados |
-| Entradas | Muestra las diferencias de archivo que no han sido preparadas |
-| Procesos| Muestra las diferencias de archivo que no han sido preparadas |
-| Salidas| Muestra las diferencias de archivo que no han sido prepara |
-| Prioridad| Muestra las diferencias de archivo que no han sido preparadas |
-| Dependencias| Muestra las diferencias de archivo que no han sido preparadas |
+**4. Establecer el precio de los espacios** 
 
-**4. Establecer el precio de los espacios**
-
-| Id. Requerimiento | FR-004 |
-| --- | --- |
-| Descripción | Enumera todos los archivos nuevos o modificados |
-| Entradas | Muestra las diferencias de archivo que no han sido preparadas |
-| Procesos| Muestra las diferencias de archivo que no han sido preparadas |
-| Salidas| Muestra las diferencias de archivo que no han sido prepara |
-| Prioridad| Muestra las diferencias de archivo que no han sido preparadas |
-| Dependencias| Muestra las diferencias de archivo que no han sido preparadas |
+| Id. Requerimiento | FR-004 | 
+| --- | --- | 
+| Descripción | El portal web ofrecerá la opción para establecer los precios de los espacios del parqueadero | 
+| Entradas | Precio| 
+| Procesos| El administrador del parqueo tendrá una opción ¿Establecer Precio?, en donde se encargará de establecer el precio al espacio según las condiciones que el contenga | 
+| Salidas| Muestra el precio establecido | 
+| Prioridad| Alta | 
 
 **5. Establecer políticas y promociones**
 
