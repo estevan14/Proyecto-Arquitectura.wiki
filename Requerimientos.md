@@ -43,6 +43,18 @@
 | Prioridad| Muestra las diferencias de archivo que no han sido preparadas |
 | Dependencias| Muestra las diferencias de archivo que no han sido preparadas |
 
+**4. Consulta del saldo de tarjeta socio **
+
+| Id. Requerimiento | FR-005 |
+| --- | --- |
+| Descripción | Enumera todos los archivos nuevos o modificados |
+| Entradas | Muestra las diferencias de archivo que no han sido preparadas |
+| Procesos| Muestra las diferencias de archivo que no han sido preparadas |
+| Salidas| Muestra las diferencias de archivo que no han sido prepara |
+| Prioridad| Muestra las diferencias de archivo que no han sido preparadas |
+| Dependencias| Muestra las diferencias de archivo que no han sido preparadas |
+
+
 
 ## Modulo de Gestión de parqueadero 
 
@@ -105,7 +117,6 @@
 
  **1. Adquirir Tarjeta de socio**
 
-
 | Id. Requerimiento | FR-001 |
 | --- | --- |
 | Descripción | Enumera todos los archivos nuevos o modificados |
@@ -115,4 +126,28 @@
 | Prioridad| Muestra las diferencias de archivo que no han sido preparadas |
 | Dependencias| Muestra las diferencias de archivo que no han sido preparadas |
 
-**2. **
+**2. Recargar la tarjeta socio**
+
+| Id. Requerimiento | FR-002 |
+| --- | --- |
+| Descripción | Enumera todos los archivos nuevos o modificados |
+| Entradas | Muestra las diferencias de archivo que no han sido preparadas |
+| Procesos| Muestra las diferencias de archivo que no han sido preparadas |
+| Salidas| Muestra las diferencias de archivo que no han sido prepara |
+| Prioridad| Muestra las diferencias de archivo que no han sido preparadas |
+| Dependencias| Muestra las diferencias de archivo que no han sido preparadas |
+
+
+**4. Cobro del alquiler del espacio**
+
+| Id. Requerimiento | FR-003 |
+| --- | --- |
+| Descripción | Enumera todos los archivos nuevos o modificados |
+| Entradas | Muestra las diferencias de archivo que no han sido preparadas |
+| Procesos| Muestra las diferencias de archivo que no han sido preparadas |
+| Salidas| Muestra las diferencias de archivo que no han sido prepara |
+| Prioridad| Muestra las diferencias de archivo que no han sido preparadas |
+| Dependencias| Muestra las diferencias de archivo que no han sido preparadas |
+
+
+
