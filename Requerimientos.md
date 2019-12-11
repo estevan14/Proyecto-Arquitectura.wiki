@@ -35,9 +35,9 @@
 
 | Id. Requerimiento | FR-004 | 
 | --- | --- | 
-| Descripción | El portal web debe permitir realizar reservas de lugares en los parqueaderos que se encuentren registrados | 
+| Descripción | El portal web debe permitir realizar reservas de espacios en los parqueaderos que se encuentren registrados por medio de la tarjeta socio(tarjeta digital) | 
 | Entradas | Ubicación del parqueadero, tiempo de reserva, tarjeta socio. | 
-| Procesos| El conductor accede al portal web al apartado de reservación de lugar donde elegirá el parqueadero donde quiere hacer la reserva y si se encuentra disponible un espacio se le asignará uno aleatoriamente.  | 
+| Procesos| El conductor accede al portal web al apartado de ¿reservación de lugar? en donde elegirá uno de los espacios disponibles, en donde su reserva durara 10 minutos pasado este tiempo volverá el espacio a estar libre.| 
 | Salidas| Visualización de reserva | 
 | Prioridad| Alta |  
 
@@ -57,10 +57,10 @@
   
 | Id. Requerimiento | FR-006 | 
 | --- | --- | 
-| Descripción | El portal web debe permitir a los dueños de parqueaderos registrar sus negocios de parqueo | 
+| Descripción | El portal web debe permitir a los dueños de parqueaderos registrar sus negocios de parqueo| 
 | Entradas | Ubicación del parqueadero, espacios disponibles| 
-| Procesos| Las empresas de parqueaderos podrán registrarse en un apartado del portal web donde se desplegará información que deben llenar para su registro como la ubicación espacios disponibles y precio por lugar de parqueo | 
-| Salidas| Registro de empresa | 
+| Procesos| Las empresas de parqueaderos podrán registrarse en un apartado del portal web donde se desplegará información que deben llenar para su registro como la ubicación espacios disponibles y precio por lugar de parqueo| 
+| Salidas| Registro de empresa| 
 | Prioridad| Alta | 
 
 **2. FR-007 Disponibilidad de los espacios de los parqueaderos** 
@@ -99,7 +99,7 @@
 
 | Id. Requerimiento | FR-010 |
 | --- | --- |
-| Descripción | El conductor podrá a |
+| Descripción | El conductor podrá adquirir la tarjeta de socio (tarjeta digital) en las empresas parqueaderos |
 | Entradas | Muestra las diferencias de archivo que no han sido preparadas |
 | Procesos| Muestra las diferencias de archivo que no han sido preparadas |
 | Salidas| Muestra las diferencias de archivo que no han sido prepara |
