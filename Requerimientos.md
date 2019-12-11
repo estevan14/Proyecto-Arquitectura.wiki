@@ -30,6 +30,7 @@
 | Salidas| Visualización del tiempo de liberación de espacios disponibles. | 
 | Prioridad| Media |  
 
+
 **4. Reservación del espacio de un parqueadero ** 
 
 | Id. Requerimiento | FR-004 | 
@@ -39,6 +40,7 @@
 | Procesos| El conductor accede al portal web al apartado de reservación de lugar donde elegirá el parqueadero donde quiere hacer la reserva y si se encuentra disponible un espacio se le asignará uno aleatoriamente.  | 
 | Salidas| Visualización de reserva | 
 | Prioridad| Alta |  
+
 
 **5. Consulta del saldo de tarjeta socio ** 
 
