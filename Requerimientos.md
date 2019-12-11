@@ -80,7 +80,7 @@
 | Descripción | El portal web permitirá obtener información sobre la demanda que han tenido los espacios del parqueadero. | 
 | Entradas | Solicitud de consulta de la demanda de los espacios| 
 | Procesos| El administrador del parqueadero accede a la opción ¿Información de uso?, en donde se mostrará información relevante sobre el alquiler de los espacios | 
-| Salidas| Visualización del uso de los espacios| 
+| Salidas| Visualización de la demanda de los espacios| 
 | Prioridad| Media | 
 
 **4. FR-009 Establecer el precio de los espacios** 
@@ -123,7 +123,7 @@
 | Id. Requerimiento | FR-012 |
 | --- | --- |
 | Descripción | Cobro del tiempo que estuvo reservado el espacio|
-| Entradas | Hora inicio, Hora final |
+| Entradas | Hora inicio, Hora final, precio del espacio |
 | Procesos| El portal web ser encarga de calcular el tiempo que estuvo alquilado el espacio para luego multiplicarlo con el precio de espacio establecido anteriormente por el administrador.|
 | Salidas| Precio por el alquiler del espacio|
 | Prioridad| Alta |
