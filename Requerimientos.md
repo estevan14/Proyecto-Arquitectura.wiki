@@ -87,7 +87,7 @@
 
 | Id. Requerimiento | FR-009 | 
 | --- | --- | 
-| Descripción | El portal web ofrecerá la opción para establecer los precios de los espacios del parqueadero | 
+| Descripción | El portal web ofrecerá la opción para establecer los precios de los espacios del parqueadero| 
 | Entradas | Precio| 
 | Procesos| El administrador del parqueo tendrá una opción ¿Establecer Precio?, en donde se encargará de establecer el precio al espacio según las condiciones que el contenga | 
 | Salidas| Muestra el precio establecido | 
@@ -97,12 +97,12 @@
 
 | Id. Requerimiento | FR-010 |
 | --- | --- |
-| Descripción | Enumera todos los archivos nuevos o modificados |
-| Entradas | Muestra las diferencias de archivo que no han sido preparadas |
-| Procesos| Muestra las diferencias de archivo que no han sido preparadas |
-| Salidas| Muestra las diferencias de archivo que no han sido prepara |
-| Prioridad| Muestra las diferencias de archivo que no han sido preparadas |
-| Dependencias| Muestra las diferencias de archivo que no han sido preparadas |
+| Descripción | El portal web brindara opción en donde se podrá publicar la políticas y promociones |
+| Entradas | Las políticas y promociones |
+| Procesos| El administrador del parqueadero tendrá una opción ¿Información adicional? en donde determinara las políticas de su empresa, además de alguna promoción(criterio del administrador) |
+| Salidas| Visualización de las políticas y promociones   |
+| Prioridad| Media |
+
 
 ## Modulo de Gestión del cobro
 
