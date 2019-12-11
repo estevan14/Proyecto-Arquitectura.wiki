@@ -40,7 +40,7 @@
 | Salidas| Visualización de reserva | 
 | Prioridad| Alta |  
 
-**4. Consulta del saldo de tarjeta socio ** 
+**5. Consulta del saldo de tarjeta socio ** 
 
 | Id. Requerimiento | FR-005 | 
 | --- | --- | 
