@@ -103,4 +103,16 @@
 
 ## Modulo de Gestión del cobro
 
- **1. **
+ **1. Adquirir Tarjeta de socio**
+
+
+| Id. Requerimiento | FR-001 |
+| --- | --- |
+| Descripción | Enumera todos los archivos nuevos o modificados |
+| Entradas | Muestra las diferencias de archivo que no han sido preparadas |
+| Procesos| Muestra las diferencias de archivo que no han sido preparadas |
+| Salidas| Muestra las diferencias de archivo que no han sido prepara |
+| Prioridad| Muestra las diferencias de archivo que no han sido preparadas |
+| Dependencias| Muestra las diferencias de archivo que no han sido preparadas |
+
+**2. **
