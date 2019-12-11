@@ -69,16 +69,17 @@
 | Prioridad| Muestra las diferencias de archivo que no han sido preparadas |
 | Dependencias| Muestra las diferencias de archivo que no han sido preparadas |
 
-**2. Disponibilidad de los espacios  **
+**2. Disponibilidad de los espacios** 
 
-| Id. Requerimiento | FR-002 |
-| --- | --- |
-| Descripción | Enumera todos los archivos nuevos o modificados |
-| Entradas | Muestra las diferencias de archivo que no han sido preparadas |
-| Procesos| Muestra las diferencias de archivo que no han sido preparadas |
-| Salidas| Muestra las diferencias de archivo que no han sido prepara |
-| Prioridad| Muestra las diferencias de archivo que no han sido preparadas |
-| Dependencias| Muestra las diferencias de archivo que no han sido preparadas |
+| Id. Requerimiento | FR-002 | 
+| --- | --- | 
+| Descripción |Los espacios del cambiaran de estado por acción del conductor (cliente) cuando este reservado o esté disponible y se actualizara en el portal web, además el administrador del parqueadero podrá cambiar la disponibilidad del parqueadero por diferentes motivos.| 
+| Entradas | Muestra las diferencias de archivo que no han sido preparadas | 
+| Procesos| Muestra las diferencias de archivo que no han sido preparadas | 
+| Salidas| Muestra las diferencias de archivo que no han sido prepara | 
+| Prioridad| Muestra las diferencias de archivo que no han sido preparadas | 
+| Dependencias| Muestra las diferencias de archivo que no han sido preparadas | 
+
 
 **3. Consulta de información del uso de los espacios**
 
