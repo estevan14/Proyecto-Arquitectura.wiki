@@ -120,7 +120,7 @@
 | Id. Requerimiento | FR-012 |
 | --- | --- |
 | Descripción | Cobro del tiempo que estuvo reservado el espacio|
-| Entradas | Hora inicio, Hora final, precio del espacio |
+| Entradas | Fecha emisión, Hora inicio, Hora final, precio del espacio |
 | Procesos| El portal web ser encarga de calcular el tiempo que estuvo alquilado el espacio para luego multiplicarlo con el precio de espacio establecido anteriormente por el administrador.|
 | Salidas| Precio por el alquiler del espacio|
 | Prioridad| Alta |
