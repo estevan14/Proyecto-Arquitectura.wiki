@@ -63,13 +63,13 @@
 | Salidas| Registro de empresa | 
 | Prioridad| Alta | 
 
-**2. FR-007 Disponibilidad de los espacios** 
+**2. FR-007 Disponibilidad de los espacios de los parqueaderos** 
 
 | Id. Requerimiento | FR-007 | 
 | --- | --- | 
 | Descripción | El portal web mostrara en qué estado se encuentren los espacios de los parqueaderos.| 
 | Entradas | Estados de los espacios | 
-| Procesos| El portal web se encargará de actualizar una vez que un espacio este alquilado, también realizará el mismo proceso al momento de que esté disponible.  Además, el administrador del parqueadero pondrá la disponibilidad de los espacios manualmente cuando estos estén deshabilitados por diferentes motivos. | 
+| Procesos| El portal web se encargará de actualizar una vez que un espacio este alquilado, también realizará el mismo proceso al momento de que esté disponible.  Además, el administrador del parqueadero pondrá la disponibilidad de los espacios manualmente cuando estos estén des-habilitados por diferentes motivos. | 
 | Salidas| Visualización del estado de los espacios | 
 | Prioridad| Alta | 
 
@@ -93,24 +93,13 @@
 | Salidas| Muestra el precio establecido | 
 | Prioridad| Alta | 
 
-**5. FR-010 Establecer políticas y promociones**
+## Modulo de Gestión del cobro
+
+ **1. FR-010 Adquirir Tarjeta de socio**
 
 | Id. Requerimiento | FR-010 |
 | --- | --- |
-| Descripción | El portal web brindara opción en donde se podrá publicar la políticas y promociones |
-| Entradas | Las políticas y promociones |
-| Procesos| El administrador del parqueadero tendrá una opción ¿Información adicional? en donde determinara las políticas de su empresa, además de alguna promoción(criterio del administrador) |
-| Salidas| Visualización de las políticas y promociones   |
-| Prioridad| Media |
-
-
-## Modulo de Gestión del cobro
-
- **1. FR-011 Adquirir Tarjeta de socio**
-
-| Id. Requerimiento | FR-011 |
-| --- | --- |
-| Descripción | Enumera todos los archivos nuevos o modificados |
+| Descripción | El conductor podrá a |
 | Entradas | Muestra las diferencias de archivo que no han sido preparadas |
 | Procesos| Muestra las diferencias de archivo que no han sido preparadas |
 | Salidas| Muestra las diferencias de archivo que no han sido prepara |
@@ -119,7 +108,7 @@
 
 **2. FR-012 Recargar la tarjeta socio**
 
-| Id. Requerimiento | FR-012 |
+| Id. Requerimiento | FR-011 |
 | --- | --- |
 | Descripción | Enumera todos los archivos nuevos o modificados |
 | Entradas | Muestra las diferencias de archivo que no han sido preparadas |
@@ -131,14 +120,13 @@
 
 **4. FR-013 Cobro del alquiler del espacio**
 
-| Id. Requerimiento | FR-013 |
+| Id. Requerimiento | FR-012 |
 | --- | --- |
-| Descripción | Enumera todos los archivos nuevos o modificados |
-| Entradas | Muestra las diferencias de archivo que no han sido preparadas |
-| Procesos| Muestra las diferencias de archivo que no han sido preparadas |
-| Salidas| Muestra las diferencias de archivo que no han sido prepara |
-| Prioridad| Muestra las diferencias de archivo que no han sido preparadas |
-| Dependencias| Muestra las diferencias de archivo que no han sido preparadas |
+| Descripción | Cobro del tiempo que estuvo reservado el espacio |
+| Entradas | Hora inicio, Hora final |
+| Procesos| El portal web ser encarga de calcular el tiempo que estuvo alquilado el espacio para luego multiplicarlo con el precio de espacio.
+| Salidas| Precio del alquiler del espacio|
+| Prioridad| Alta |
 
 
 
