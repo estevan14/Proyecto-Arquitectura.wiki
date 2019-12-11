@@ -111,8 +111,8 @@
 | --- | --- |
 | Descripción | Recargar la tarjeta por medio |
 | Entradas | Identificador de la tarjeta, información adicional  |
-| Procesos| El conductor procede a realizar la recargar  |
-| Salidas| Muestra las diferencias de archivo que no han sido prepara |
+| Procesos| El conductor procede a realizar la recargar de la tarjeta de socio a través de una transferencia electrónica   |
+| Salidas| Saldo disponible en la tarjeta|
 | Prioridad| Muestra las diferencias de archivo que no han sido preparadas |
 
 **4. FR-013 Cobro del alquiler del espacio**
@@ -122,7 +122,7 @@
 | Descripción | Cobro del tiempo que estuvo reservado el espacio|
 | Entradas | Fecha emisión, Hora inicio, Hora final, precio del espacio |
 | Procesos| El portal web ser encarga de calcular el tiempo que estuvo alquilado el espacio para luego multiplicarlo con el precio de espacio establecido anteriormente por el administrador.|
-| Salidas| Precio por el alquiler del espacio|
+| Salidas| Pago del alquiler|
 | Prioridad| Alta |
 
 
