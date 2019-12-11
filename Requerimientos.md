@@ -1,6 +1,7 @@
 ## Modulo de Información al Conductor  
 
 **1. Consultar espacios disponibles en los parquederos registrados** 
+
 | Id. Requerimiento | FR-001 | 
 | --- | --- | 
 | Descripción | El portal web debe permitir consular los espacios disponibles de cualquier parqueadero | 
