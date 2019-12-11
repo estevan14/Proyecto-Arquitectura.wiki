@@ -51,18 +51,17 @@
 | Salidas| Visuzlización de saldo | 
 | Prioridad| Alta | 
 
-## Modulo de Gestión de parqueadero 
+## Modulo de Gestión de parqueadero  
 
-**1. Registrar empresas (parqueaderos)**
-
-| Id. Requerimiento | FR-001 |
-| --- | --- |
-| Descripción | Enumera todos los archivos nuevos o modificados |
-| Entradas | Muestra las diferencias de archivo que no han sido preparadas |
-| Procesos| Muestra las diferencias de archivo que no han sido preparadas |
-| Salidas| Muestra las diferencias de archivo que no han sido prepara |
-| Prioridad| Muestra las diferencias de archivo que no han sido preparadas |
-| Dependencias| Muestra las diferencias de archivo que no han sido preparadas |
+**1. Registrar empresas (parqueaderos)** 
+  
+| Id. Requerimiento | FR-001 | 
+| --- | --- | 
+| Descripción | El portal web debe permitir a los dueños de parqueaderos registrar sus negocios de parqueo | 
+| Entradas | Ubicación del parqueadero, espacios disponibles| 
+| Procesos| Las empresas de parqueaderos podrán registrarse en un apartado del portal web donde se desplegará información que deben llenar para su registro como la ubicación espacios disponibles y precio por lugar de parqueo | 
+| Salidas| Registro de empresa | 
+| Prioridad| Alta | 
 
 **2. Disponibilidad de los espacios** 
 
