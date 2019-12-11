@@ -100,8 +100,8 @@
 | Id. Requerimiento | FR-010 |
 | --- | --- |
 | Descripción | El conductor puede adquirir la tarjeta de socio (tarjeta digital) en el portal web|
-| Entradas | Pago |
-| Procesos| El conductor tendrá un la opción de ¿Ser socio?, la misma le permitirá adquirir una tarjeta digital que tendrá un  código único, ademas de datos relevante para que pueda recargar la tarjeta.|
+| Entradas | Identificador de la tarjeta |
+| Procesos| El conductor tendrá un la opción de ¿Ser socio?, la misma le permitirá adquirir una tarjeta digital que tendrá un  código único, que luego procederá a recargara cuando la comiences a utilizar.|
 | Salidas| Adquisición de la tarjeta con su identificador |
 | Prioridad| Media |
 
@@ -109,9 +109,9 @@
 
 | Id. Requerimiento | FR-011 |
 | --- | --- |
-| Descripción | Tener saldo disponible en la tarjeta socio |
+| Descripción | Recargar la tarjeta por medio |
 | Entradas | Identificador de la tarjeta, información adicional  |
-| Procesos| El conductor proce |
+| Procesos| El conductor procede a realizar la recargar  |
 | Salidas| Muestra las diferencias de archivo que no han sido prepara |
 | Prioridad| Muestra las diferencias de archivo que no han sido preparadas |
 
