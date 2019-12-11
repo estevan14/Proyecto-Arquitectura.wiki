@@ -48,7 +48,7 @@
 | Descripción | El portar web debe permitir realizará una operación a la tarjeta socio donde se informará el saldo que cuenta. | 
 | Entradas | Tarjeta socio. | 
 | Procesos| El conductor al realizar su reserva con la tarjeta socio el portal web realiza una operación donde se obtendrá el saldo con el que cuenta la tarjeta   | 
-| Salidas| Visuzlización de saldo | 
+| Salidas| Visualización de saldo | 
 | Prioridad| Alta | 
 
 ## Modulo de Gestión de parqueadero  
@@ -122,10 +122,10 @@
 
 | Id. Requerimiento | FR-012 |
 | --- | --- |
-| Descripción | Cobro del tiempo que estuvo reservado el espacio |
+| Descripción | Cobro del tiempo que estuvo reservado el espacio|
 | Entradas | Hora inicio, Hora final |
-| Procesos| El portal web ser encarga de calcular el tiempo que estuvo alquilado el espacio para luego multiplicarlo con el precio de espacio.
-| Salidas| Precio del alquiler del espacio|
+| Procesos| El portal web ser encarga de calcular el tiempo que estuvo alquilado el espacio para luego multiplicarlo con el precio de espacio establecido anteriormente por el administrador.|
+| Salidas| Precio por el alquiler del espacio|
 | Prioridad| Alta |
 
 
