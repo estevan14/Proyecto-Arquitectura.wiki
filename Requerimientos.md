@@ -1,6 +1,6 @@
 ## Modulo de Información al Conductor  
 
-**1. Consultar espacios disponibles en los parquederos registrados** 
+**1. FR-001 Consultar espacios disponibles en los parquederos registrados** 
 
 | Id. Requerimiento | FR-001 | 
 | --- | --- | 
@@ -10,7 +10,7 @@
 | Salidas| Resultados de los espacios disponibles | 
 | Prioridad| Alta |  
 
-**2. Consultar el tiempo en que se demora en llegar a él parqueadero seleccionado** 
+**2. FR-002 Consultar el tiempo en que se demora en llegar a él parqueadero seleccionado** 
 
 | Id. Requerimiento | FR-002 | 
 | --- | --- | 
@@ -20,7 +20,7 @@
 | Salidas| Visualización del tiempo de distancia | 
 | Prioridad| Media |  
 
-**3. Consultar el tiempo en que se liberan los espacios del parqueo** 
+**3. FR-003 Consultar el tiempo en que se liberan los espacios del parqueo** 
 
 | Id. Requerimiento | FR-003 | 
 | --- | --- | 
@@ -31,7 +31,7 @@
 | Prioridad| Media |  
 
 
-**4. Reservación del espacio de un parqueadero**
+**4. FR-004 Reservación del espacio de un parqueadero**
 
 | Id. Requerimiento | FR-004 | 
 | --- | --- | 
@@ -41,7 +41,7 @@
 | Salidas| Visualización de reserva | 
 | Prioridad| Alta |  
 
-**5. Consulta del saldo de tarjeta socio**
+**5. FR-006 Consulta del saldo de tarjeta socio**
 
 | Id. Requerimiento | FR-005 | 
 | --- | --- | 
@@ -53,9 +53,9 @@
 
 ## Modulo de Gestión de parqueadero  
 
-**1. Registrar empresas (parqueaderos)** 
+**1. FR-006 Registrar empresas (parqueaderos)** 
   
-| Id. Requerimiento | FR-001 | 
+| Id. Requerimiento | FR-006 | 
 | --- | --- | 
 | Descripción | El portal web debe permitir a los dueños de parqueaderos registrar sus negocios de parqueo | 
 | Entradas | Ubicación del parqueadero, espacios disponibles| 
@@ -63,9 +63,9 @@
 | Salidas| Registro de empresa | 
 | Prioridad| Alta | 
 
-**2. Disponibilidad de los espacios** 
+**2. FR-007 Disponibilidad de los espacios** 
 
-| Id. Requerimiento | FR-002 | 
+| Id. Requerimiento | FR-007 | 
 | --- | --- | 
 | Descripción | El portal web mostrara en qué estado se encuentren los espacios de los parqueaderos.| 
 | Entradas | Estados de los espacios | 
@@ -73,9 +73,9 @@
 | Salidas| Visualización del estado de los espacios | 
 | Prioridad| Alta | 
 
-**3. Consulta de información sobre el uso de los espacios** 
+**3. FR-008 Consulta de información sobre el uso de los espacios** 
 
-| Id. Requerimiento | FR-003 | 
+| Id. Requerimiento | FR-008 | 
 | --- | --- | 
 | Descripción | El portal web permitirá obtener información sobre la demanda que han tenido los espacios del parqueadero. | 
 | Entradas | Solicitud de consulta de la demanda de los espacios| 
@@ -83,9 +83,9 @@
 | Salidas| Visualización del uso de los espacios| 
 | Prioridad| Media | 
 
-**4. Establecer el precio de los espacios** 
+**4. FR-009 Establecer el precio de los espacios** 
 
-| Id. Requerimiento | FR-004 | 
+| Id. Requerimiento | FR-009 | 
 | --- | --- | 
 | Descripción | El portal web ofrecerá la opción para establecer los precios de los espacios del parqueadero | 
 | Entradas | Precio| 
@@ -93,9 +93,9 @@
 | Salidas| Muestra el precio establecido | 
 | Prioridad| Alta | 
 
-**5. Establecer políticas y promociones**
+**5. FR-010 Establecer políticas y promociones**
 
-| Id. Requerimiento | FR-005 |
+| Id. Requerimiento | FR-010 |
 | --- | --- |
 | Descripción | Enumera todos los archivos nuevos o modificados |
 | Entradas | Muestra las diferencias de archivo que no han sido preparadas |
@@ -106,9 +106,9 @@
 
 ## Modulo de Gestión del cobro
 
- **1. Adquirir Tarjeta de socio**
+ **1. FR-011 Adquirir Tarjeta de socio**
 
-| Id. Requerimiento | FR-001 |
+| Id. Requerimiento | FR-011 |
 | --- | --- |
 | Descripción | Enumera todos los archivos nuevos o modificados |
 | Entradas | Muestra las diferencias de archivo que no han sido preparadas |
@@ -117,9 +117,9 @@
 | Prioridad| Muestra las diferencias de archivo que no han sido preparadas |
 | Dependencias| Muestra las diferencias de archivo que no han sido preparadas |
 
-**2. Recargar la tarjeta socio**
+**2. FR-012 Recargar la tarjeta socio**
 
-| Id. Requerimiento | FR-002 |
+| Id. Requerimiento | FR-012 |
 | --- | --- |
 | Descripción | Enumera todos los archivos nuevos o modificados |
 | Entradas | Muestra las diferencias de archivo que no han sido preparadas |
@@ -129,9 +129,9 @@
 | Dependencias| Muestra las diferencias de archivo que no han sido preparadas |
 
 
-**4. Cobro del alquiler del espacio**
+**4. FR-013 Cobro del alquiler del espacio**
 
-| Id. Requerimiento | FR-003 |
+| Id. Requerimiento | FR-013 |
 | --- | --- |
 | Descripción | Enumera todos los archivos nuevos o modificados |
 | Entradas | Muestra las diferencias de archivo que no han sido preparadas |
