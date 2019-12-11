@@ -99,24 +99,21 @@
 
 | Id. Requerimiento | FR-010 |
 | --- | --- |
-| Descripción | El conductor puede adquirir la tarjeta de socio (tarjeta digital) en los parqueaderos   |
+| Descripción | El conductor puede adquirir la tarjeta de socio (tarjeta digital) en el portal web|
 | Entradas | Pago |
-| Procesos| El conductor para poder adquirir deberá realizar el pago por las diferentes opciones, correspondiente sin |
-| Salidas| Muestra las diferencias de archivo que no han sido prepara |
-| Prioridad| Muestra las diferencias de archivo que no han sido preparadas |
-| Dependencias| Muestra las diferencias de archivo que no han sido preparadas |
+| Procesos| El conductor tendrá un la opción de ¿Ser socio?, la misma le permitirá adquirir una tarjeta digital que tendrá un  código único, ademas de datos relevante para que pueda recargar la tarjeta.|
+| Salidas| Adquisición de la tarjeta con su identificador |
+| Prioridad| Media |
 
 **2. FR-012 Recargar la tarjeta socio**
 
 | Id. Requerimiento | FR-011 |
 | --- | --- |
-| Descripción | Enumera todos los archivos nuevos o modificados |
-| Entradas | Muestra las diferencias de archivo que no han sido preparadas |
-| Procesos| Muestra las diferencias de archivo que no han sido preparadas |
+| Descripción | Tener saldo disponible en la tarjeta socio |
+| Entradas | Identificador de la tarjeta, información adicional  |
+| Procesos| El conductor proce |
 | Salidas| Muestra las diferencias de archivo que no han sido prepara |
 | Prioridad| Muestra las diferencias de archivo que no han sido preparadas |
-| Dependencias| Muestra las diferencias de archivo que no han sido preparadas |
-
 
 **4. FR-013 Cobro del alquiler del espacio**
 
