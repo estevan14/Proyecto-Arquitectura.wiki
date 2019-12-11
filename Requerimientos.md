@@ -1,5 +1,5 @@
 ## Modulo de Información al Conductor 
-**1. Consultar espacios disponibles en los parquederos resgitrados**
+**1. Consultar espacios disponibles en los parquederos registrados**
 
 | Id. Requerimiento | FR-001 |
 | --- | --- |
