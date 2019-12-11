@@ -99,9 +99,9 @@
 
 | Id. Requerimiento | FR-010 |
 | --- | --- |
-| Descripción | El conductor podrá adquirir la tarjeta de socio (tarjeta digital) en las empresas parqueaderos |
-| Entradas | Muestra las diferencias de archivo que no han sido preparadas |
-| Procesos| Muestra las diferencias de archivo que no han sido preparadas |
+| Descripción | El conductor puede adquirir la tarjeta de socio (tarjeta digital) en los parqueaderos   |
+| Entradas | Pago |
+| Procesos| El conductor para poder adquirir deberá realizar el pago por las diferentes opciones, correspondiente sin |
 | Salidas| Muestra las diferencias de archivo que no han sido prepara |
 | Prioridad| Muestra las diferencias de archivo que no han sido preparadas |
 | Dependencias| Muestra las diferencias de archivo que no han sido preparadas |
