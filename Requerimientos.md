@@ -81,7 +81,18 @@
 
 **4. Establecer el precio de los espacios**
 
-| Id. Reqquerimiento | FR-004 |
+| Id. Requerimiento | FR-004 |
+| --- | --- |
+| Descripción | Enumera todos los archivos nuevos o modificados |
+| Entradas | Muestra las diferencias de archivo que no han sido preparadas |
+| Procesos| Muestra las diferencias de archivo que no han sido preparadas |
+| Salidas| Muestra las diferencias de archivo que no han sido prepara |
+| Prioridad| Muestra las diferencias de archivo que no han sido preparadas |
+| Dependencias| Muestra las diferencias de archivo que no han sido preparadas |
+
+**5. Establecer políticas y promociones**
+
+| Id. Requerimiento | FR-005 |
 | --- | --- |
 | Descripción | Enumera todos los archivos nuevos o modificados |
 | Entradas | Muestra las diferencias de archivo que no han sido preparadas |
