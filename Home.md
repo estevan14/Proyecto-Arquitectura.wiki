@@ -17,14 +17,17 @@ manera, para que se adapte a su modelo de negocio y a los conductores les debe
 ayudar a encontrar parqueos lo antes posible. Además, la solución debe brindar formas
 innovadoras de funcionamiento que resulten atractivas tanto a conductores como a
 parqueaderos, que motiven al uso de la solución.
-Descripción de la solución
+## Descripción de la solución
 Para dar solución a la problemática anterior se han seleccionado los siguientes
 elementos básicos:
-• Información al conductor.
-• Gestión del parqueadero.
-• Gestión del cobro.
+* Información al conductor.
+* Gestión del parqueadero.
+* Gestión del cobro.
+
 A continuación se describen cada uno de estos elementos
-Información al conductor
+
+## **Información al conductor**
+
 Es fundamental que el conductor este informado sobre la disponibilidad de parqueos.
 Con este fin es necesario contar con un mecanismo de consulta que le informe al
 conductor sobre los parqueaderos que tienen espacios disponibles, de tal manera que
@@ -38,7 +41,9 @@ Los conductores no deben registrarse para poder realizar las consultas, el mecan
 consulta será público y gratuito. Sin embargo, al usarlo el conductor autoriza a recolectar
 todos los datos que se puedan obtener según el canal de comunicación que se utilice,
 esta acción de ninguna manera comprometerá información personal del conductor. 
-Gestión del parqueadero
+
+## Gestión del parqueadero
+
 Los parqueaderos que podrán participar de la iniciativa son únicamente los privados.
 Estas empresas necesitan registrarse para ser parte de la iniciativa y se comprometen a
 compartir información sobre su ubicación (dirección, latitud y longitud), así como
@@ -67,7 +72,9 @@ configuración que podrán ser seleccionados por la empresa (parqueadero) y que 
 ayuden a cumplir con sus aspiraciones económicas. Más adelante se describen algunos
 de los esquemas de configuración. Estos esquemas deberán ser dinámicos y podrán
 cambiar con el transcurso del tiempo.
-Gestión del cobro
+
+## Gestión del cobro
+
 Es aquí en donde se propone una gestión diferente, si bien se seguirá utilizando el pago
 en efectivo, en ciertos casos, existe la necesidad de implementar otros tipos de cobro,
 tales como tarjetas de crédito o débito e inclusive dejar abierta la posibilidad para el uso
@@ -103,7 +110,9 @@ El conductor podrá consultar el saldo disponible de una tarjeta y siempre que l
 (búsqueda, reserva y alquiler) y según el costo del parqueadero que usa, se deberá
 informarle sobre el tiempo que dispone según su saldo disponible. De esta forma el
 conductor estará siempre informado.
-Otras características
+
+## Otras características
+
 La aplicación buscará siempre proteger la identidad del conductor, es por ello que en
 ninguno de sus servicios se utilizar información personal o del vehículo.
 Todas las recargas de las tarjetas se harán a través de pasarelas de pago, de tal forma
