@@ -128,5 +128,5 @@
 
 ## Diagrama de casos de usos
 
-
+![Diagrama de casos de usos](https://i.imgur.com/301ka9M.jpg)
 
