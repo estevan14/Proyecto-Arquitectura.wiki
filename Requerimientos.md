@@ -1,3 +1,16 @@
+## Alcance
+
+El Sistema de parqueadero automotor.  
+
+Es un sistema web, se implementará como un sistema de visualización y manejo de lugares disponibles para parquear su vehículo automotor dentro de la ciudad de Loja. Un administrador utiliza el portal web con el fin de manejar el sistema y mantener la información exacta de lugares disponibles con diferentes opciones para el alquiler de los puestos. Los usuarios realizan las peticiones a través de una interfaz web médiate un ingreso al sistema sin necesidad de registrase para el uso del mismo, los dueños de parqueaderos deberán registrarse para que pueda utilizar el servicio y colocar la ubicación y espacios de lugares que tiene disponibles, se  podrá toma de decisiones de conceder la alternativa para el alquiler de lugar sea ya por mes o por horas  y poder observar  su disponibilidad de días hábiles, horas u otra opción disponible por parte de dueño del parqueadero, la opción de pago será en efectivo o por una tarjeta que se podrá recargar para su uso inmediato en cualquier parqueadero afiliado. 
+
+## Actores que intervienen
+| Nombre Actores | Descripción | 
+| --- | --- | 
+| Empresas Parqueaderos | Representante que se encargar de registrar su empresa en el sistema | 
+| Conductor | Alguien que interactúa con el sistema | 
+
+
 ## Modulo de Información al Conductor  
 
 **1. FR-001 Consultar espacios disponibles en los parquederos registrados** 
