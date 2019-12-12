@@ -111,7 +111,7 @@
 | --- | --- |
 | Descripción | Recargar la tarjeta por medio |
 | Entradas | Identificador de la tarjeta, información adicional  |
-| Procesos| El conductor procede a realizar la recargar de la tarjeta de socio a través de una transferencia electrónica   |
+| Procesos| El conductor procede a realizar la recargar de la tarjeta de socio a través de pasarelas de pago |
 | Salidas| Saldo disponible en la tarjeta|
 | Prioridad| Muestra las diferencias de archivo que no han sido preparadas |
 
