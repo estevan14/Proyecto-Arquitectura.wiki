@@ -8,6 +8,7 @@ Es un sistema web, se implementará como un sistema de visualización y manejo d
 | Empresas Parqueaderos | Representante que se encargar de registrar su empresa en el sistema | 
 | Conductor | Alguien que interactúa con el sistema | 
 
+
 ## Modulo de Información al Conductor  
 
 **1. FR-001 Consultar espacios disponibles en los parquederos registrados** 
