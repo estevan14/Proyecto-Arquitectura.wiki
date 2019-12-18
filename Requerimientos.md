@@ -139,5 +139,5 @@ Es un sistema web, se implementará como un sistema de visualización y manejo d
 
 ## Diagrama de casos de usos
 
-![Diagrama de casos de usos](https://i.imgur.com/301ka9M.jpg)
+![Diagrama de casos de usos](https://i.imgur.com/hF09MRX.jpg)
 
