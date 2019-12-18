@@ -1,1 +1,1 @@
-![Diagrama de funcionalidad del sistema](https://imgur.com/2ZJCcDq)
+![Diagrama de funcionalidad del sistema](https://imgur.com/2ZJCcDq.png)
