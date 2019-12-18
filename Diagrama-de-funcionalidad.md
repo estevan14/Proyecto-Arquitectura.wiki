@@ -3,4 +3,4 @@ Diagrama 1
 
 Diagrama 2
 
-![Diagrama](https://imgur.com/a/https://i.imgur.com/chKmKhS.png)
+![Diagrama](https://i.imgur.com/chKmKhS.png)
