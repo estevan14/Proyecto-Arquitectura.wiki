@@ -1,1 +1,1 @@
-Welcome to the Proyecto-Arquitectura wiki!
+![Diagrama](https://imgur.com/GTzqiAz.png)
