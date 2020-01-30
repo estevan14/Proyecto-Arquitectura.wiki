@@ -4,5 +4,5 @@
 ## Diagrama de Comunicación
 ![Diagrama de Comunicación 1](https://i.imgur.com/GMIDUAl.png)
 
-![Diagrama de Comunicación 2](https://i.imgur.com/nor6HLB.png)
+![Diagrama de Comunicación 2](https://i.imgur.com/TsySsED.png)
 ## Diagrama de Secuencia
