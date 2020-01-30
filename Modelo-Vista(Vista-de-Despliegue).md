@@ -3,6 +3,6 @@ En esta vista se muestra el sistema desde la perspectiva de un programador y se 
 ![Diagrama de Componentes](https://i.imgur.com/4CG6vjq.png)
 Principio de Abstracciones Estables
 En este apartado se realizo el calculo de cada uno de los componentes
-Componente de Gestión de Parqueaderos 
+#Componente de Gestión de Parqueaderos 
 ## Diagrama de Paquetes
 ![Diagrama de Paquetes](https://i.imgur.com/b6f0FfH.png)
