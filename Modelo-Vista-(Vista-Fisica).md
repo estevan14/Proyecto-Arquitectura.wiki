@@ -1,2 +1,3 @@
+En esta vista se muestra desde la perspectiva de un ingeniero de sistemas todos los componentes físicos del sistema así como las conexiones físicas entre esos componentes que conforman la solución (incluyendo los servicios). Para completar la documentación de esta vista se puede incluir el diagrama de despliegue de UML.
 ## Diagrama de Despliegue
 ![Diagrama de Despliegue](https://i.imgur.com/lErjsui.png)
