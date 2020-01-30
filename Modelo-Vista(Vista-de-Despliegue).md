@@ -3,8 +3,8 @@ En esta vista se muestra el sistema desde la perspectiva de un programador y se 
 ![Diagrama de Componentes](https://i.imgur.com/4CG6vjq.png)
 Principio de Abstracciones Estables
 En este apartado se realizo el calculo de cada uno de los componentes
-## Componente de Gestión de Parqueaderos 
-Nc= 9
+### Componente de Gestión de Parqueaderos 
+Nc= 9\n
 Na = 2
 ## Diagrama de Paquetes
 ![Diagrama de Paquetes](https://i.imgur.com/b6f0FfH.png)
