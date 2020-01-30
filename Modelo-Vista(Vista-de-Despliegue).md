@@ -2,7 +2,7 @@ En esta vista se muestra el sistema desde la perspectiva de un programador y se 
 ## Diagrama de Componentes
 ![Diagrama de Componentes](https://i.imgur.com/4CG6vjq.png)
 Principio de Abstracciones Estables
-En este apartado se realizo el calculo de cada uno de los componentes
+En este apartado se realizo el calculo de de los componentes de Gestión de Parqueo y de Cobro
 ### Componente de Gestión de Parqueo
 ![Diagrama de Componentes 1](https://i.imgur.com/ac0coST.png)
 
