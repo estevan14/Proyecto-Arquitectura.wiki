@@ -1,3 +1,4 @@
+En esta vista se muestra el sistema desde la perspectiva de un programador y se ocupa de la gestión del software; o en otras palabras, se va a mostrar como esta dividido el sistema software en componentes y las dependencias que hay entre esos componentes. Para completar la documentación de esta vista se pueden incluir los diagramas de componentes y de paquetes de UML.
 ## Diagrama de Componentes
 ![Diagrama de Componentes](https://i.imgur.com/4CG6vjq.png)
 ## Diagrama de Paquetes
