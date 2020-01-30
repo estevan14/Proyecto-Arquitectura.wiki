@@ -2,7 +2,7 @@
 ![Diagrama de Clases](https://i.imgur.com/B0bgujU.png)
 
 ## Diagrama de Comunicación
-![Diagrama de Comunicación 1](https://imgur.com/GMIDUAl)
+[img]https://i.imgur.com/GMIDUAl.png[/img]
 
 
 ## Diagrama de Secuencia
