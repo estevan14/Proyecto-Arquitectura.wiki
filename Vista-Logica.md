@@ -2,6 +2,6 @@
 ![Diagrama de Clases](https://i.imgur.com/B0bgujU.png)
 
 ## Diagrama de Comunicación
-![Diagrama de Comunicación 1](https://imgur.com/a/FRGKnff)
+https://imgur.com/a/FRGKnff
 
 ## Diagrama de Secuencia
