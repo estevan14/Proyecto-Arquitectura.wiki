@@ -1,2 +1,3 @@
+En esta vista se muestran los procesos que hay en el sistema y la forma en la que se comunican estos procesos; es decir, se representa desde la perspectiva de un integrador de sistemas, el flujo de trabajo paso a paso de negocio y operacionales de los componentes que conforman el sistema. Para completar la documentación de esta vista se puede incluir el diagrama de actividad de UML.
 ## Diagrama de Actividades
 ![Diagrama de Actividades](https://i.imgur.com/Ljv37Wt.png)
