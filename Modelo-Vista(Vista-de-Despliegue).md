@@ -7,7 +7,7 @@ En este apartado se realizo el calculo de cada uno de los componentes
 ![Diagrama de Componentes 1](https://i.imgur.com/ac0coST.png)
 
 ### Componente de gestión de cobro
-
+![Diagrama de Componentes 2](https://i.imgur.com/IfHfUgp.png)
 
 ## Diagrama de Paquetes
 ![Diagrama de Paquetes](https://i.imgur.com/b6f0FfH.png)
