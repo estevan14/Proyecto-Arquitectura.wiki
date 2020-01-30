@@ -1,3 +1,4 @@
+En esta vista se representa la funcionalidad que el sistema proporcionara a los usuarios finales. Es decir, se ha de representar lo que el sistema debe hacer, y las funciones y servicios que ofrece. Para completar la documentación de esta vista se pueden incluir los diagramas de clases, de comunicación o de secuencia de UML.
 ## Diagrama de Clases
 ![Diagrama de Clases](https://i.imgur.com/Ei9MQCn.png)
 
